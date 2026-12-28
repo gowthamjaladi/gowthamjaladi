@@ -11,25 +11,23 @@ accuracy and reliability.
 
 ### 💼 Experience
 **Software Development Engineer in Test (SDET)**, UnifyApps · Dec 2025 – Present
-- Automate **UI and backend (API) test cases with Playwright in Java**, and do manual and API testing with **Postman**.
-- **Deutsche Telekom** (long-term client): tested **AI agent** features built on RAG, indexing, tokenization, workflows and image generation, with automated, manual and API tests.
-- **UnifyApps platform:** tested **connectors** for Google, Microsoft, Jira, Airtable and more, including how they authorize and whether the data they bring in is correct, with manual and automated tests.
-- **Wasl** (short-term client): manual and automated testing of a financial and budget-planning app; found several bugs before it **went live**.
-- **Liva** (short-term client): end-to-end testing of an insurance mobile app through to a **successful launch**.
-- Independently built a **workflow automation** that tracks employee subscriptions and sends notifications about them.
+- Design and maintain automated **UI and backend (API) test suites using Playwright with Java**, alongside manual and API testing in **Postman**.
+- **Deutsche Telekom** (long-term engagement): Validated **generative AI agent** capabilities, including RAG, indexing, tokenization, multi-step workflows and image generation, through automated, manual and API testing.
+- **UnifyApps Platform:** Tested third-party **connectors** (Google, Microsoft, Jira, Airtable and others), verifying authorization flows and the accuracy of synced data across manual and automated test cycles.
+- **Wasl** (short-term engagement): Performed manual and automated testing of a financial and budget-planning application, identifying and reporting multiple defects ahead of its **successful go-live**.
+- **Liva** (short-term engagement): Conducted end-to-end testing of an insurance mobile application, supporting it through to a **successful production launch**.
+- Independently designed and built a **workflow automation** that tracks employee subscriptions and sends timely notifications.
 
 ### 🎓 Education
 - **B.Tech, Computer Science and Engineering (Data Science)**, R.V.R & J.C College of Engineering, Guntur · 2025
 
 ### 🛠️ Skills
 - **Languages:** Python, SQL, Java
-- **Data analysis:** pandas, NumPy, data cleaning and preparation, model evaluation and metrics
-- **Machine learning:** scikit-learn, PyTorch, torchvision, transfer learning (DenseNet, MobileNetV2)
-- **NLP:** Sentence Transformers (SBERT), spaCy, NLTK
-- **Testing & quality:** Playwright (Java), Postman, UI and API test automation, end-to-end testing, manual testing, mobile app testing
-- **AI & automation:** AI agents, RAG, indexing, tokenization, workflow automation
-- **Integrations:** REST APIs, SaaS connectors (Google, Microsoft, Jira, Airtable)
-- **Apps & tools:** Flask, Streamlit, Git, GitHub
+- **Data analysis:** pandas, NumPy, data cleaning and preparation, Power BI
+- **Machine Learning & NLP:** scikit-learn, PyTorch, transfer learning, spaCy, NLTK
+- **Testing & quality:** Playwright (Java), Postman, UI and API test automation, mobile app testing
+- **Generative AI:** AI agents, RAG, workflow automation, model evaluation and metrics, prompt engineering, tool calling
+- **Cloud & tools:** Git & GitHub, AWS (basics), Docker (basics)
 
 ### 📌 Projects
 
