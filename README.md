@@ -1,4 +1,4 @@
-## Hi, I'm Gowtham 👋
+## Hi, I'm Gowtham 
 
 **SDET at UnifyApps** · B.Tech in **CSE (Data Science)** from **R.V.R & J.C College of Engineering, Guntur** (2025)
 
