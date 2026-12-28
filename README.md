@@ -15,7 +15,7 @@ taught me to care about accuracy and reliability.
 - **B.Tech, Computer Science and Engineering (Data Science)**, R.V.R & J.C College of Engineering, Guntur · 2025
 
 ### 🛠️ Skills
-- **Languages:** Python, SQL
+- **Languages:** Python, SQL, Java
 - **Data analysis:** pandas, NumPy, data cleaning and preparation, model evaluation and metrics
 - **Machine learning:** scikit-learn, PyTorch, torchvision, transfer learning (DenseNet, MobileNetV2)
 - **NLP:** Sentence Transformers (SBERT), spaCy, NLTK
